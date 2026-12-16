@@ -1,0 +1,18 @@
+{
+  "entity": "alexscaves:gossamer_worm",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "ambient",
+      "cooldown": {
+        "type": "random",
+        "min": 1200,
+        "max": 6000
+      },
+      "sound": "alexscaves:gossamer_worm_idle",
+      "ordering": 90
+    }
+  ]
+}

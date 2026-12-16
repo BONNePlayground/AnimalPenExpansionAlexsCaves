@@ -1,0 +1,163 @@
+{
+  "entity": "alexscaves:sweetish_fish",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "alexscaves:purple_soda_bucket"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 0
+        }
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_red_bucket"
+          ],
+          "visibility": "ready"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    },
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "alexscaves:purple_soda_bucket"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 1
+        }
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_green_bucket"
+          ],
+          "visibility": "ready"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    },
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "alexscaves:purple_soda_bucket"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 2
+        }
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_yellow_bucket"
+          ],
+          "visibility": "ready"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    },
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "alexscaves:purple_soda_bucket"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 4
+        }
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_pink_bucket"
+          ],
+          "visibility": "ready"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    },
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "alexscaves:purple_soda_bucket"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 3
+        }
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_blue_bucket"
+          ],
+          "visibility": "ready"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    }
+  ]
+}

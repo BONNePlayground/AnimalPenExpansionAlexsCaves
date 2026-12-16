@@ -1,0 +1,42 @@
+{
+  "entity": "alexscaves:sea_pig",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "bucketable_pickup",
+      "items": [
+        "minecraft:water_bucket"
+      ],
+      "run_functions": [
+        {
+          "id": "animal_pen:bucketable_pickup"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:sea_pig_bucket"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.protected",
+          "long_text": "display.animal_pen.full_protected",
+          "main_item": [
+            "minecraft:water_bucket"
+          ],
+          "result_item": [
+            "alexscaves:sea_pig_bucket"
+          ],
+          "visibility": "not_match"
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 20
+    }
+  ]
+}

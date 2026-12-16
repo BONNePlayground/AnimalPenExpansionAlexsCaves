@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:gloomoth",
+      "required": false
+    },
+    {
+      "id": "alexscaves:notor",
+      "required": false
+    }
+  ]
+}

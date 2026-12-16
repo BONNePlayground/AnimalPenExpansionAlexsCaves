@@ -36,7 +36,7 @@ description='''${mod_description}'''
 
 [[dependencies."${mod_id}"]]
    modId="animal_pen"
-   versionRange="[2.4.2,)"
+   versionRange="[2.6.0,)"
    mandatory=true
    ordering="AFTER"
    side="BOTH"
@@ -44,6 +44,6 @@ description='''${mod_description}'''
 [[dependencies."${mod_id}"]]
    modId="alexscaves"
    mandatory=true
-   versionRange="[2.0.2,)"
+   versionRange="*"
    ordering="AFTER"
    side="BOTH"

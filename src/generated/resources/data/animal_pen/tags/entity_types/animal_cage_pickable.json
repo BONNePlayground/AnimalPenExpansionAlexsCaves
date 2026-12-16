@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:gammaroach",
+      "required": false
+    },
+    {
+      "id": "alexscaves:raycat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:candicorn",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gummy_bear",
+      "required": false
+    }
+  ]
+}

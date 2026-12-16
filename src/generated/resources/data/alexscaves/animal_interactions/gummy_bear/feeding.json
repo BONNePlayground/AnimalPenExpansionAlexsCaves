@@ -1,0 +1,343 @@
+{
+  "entity": "alexscaves:gummy_bear",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "no_feeding",
+      "items": [
+        "alexscaves:sweetish_fish_green",
+        "alexscaves:sweetish_fish_red",
+        "alexscaves:sweetish_fish_blue",
+        "alexscaves:sweetish_fish_yellow",
+        "alexscaves:sweetish_fish_pink"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": "<",
+          "value": 2
+        }
+      ],
+      "even_entity_count": true,
+      "text_lines": [
+        {
+          "long_text": "display.animal_pen.requires_food",
+          "result_item": [
+            "alexscaves:sweetish_fish_green",
+            "alexscaves:sweetish_fish_red",
+            "alexscaves:sweetish_fish_blue",
+            "alexscaves:sweetish_fish_yellow",
+            "alexscaves:sweetish_fish_pink"
+          ],
+          "visibility": "on_match",
+          "parameters": [
+            "2"
+          ]
+        }
+      ],
+      "ordering": 10
+    },
+    {
+      "id": "feeding",
+      "items": [
+        "alexscaves:sweetish_fish_red"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 0
+        }
+      ],
+      "even_entity_count": true,
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 1160,
+        "delta": 20,
+        "limit": 6000
+      },
+      "run_functions": [
+        {
+          "id": "animal_pen:feeding"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.food_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_red"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.food_cooldown",
+          "result_item": [
+            "alexscaves:sweetish_fish_red"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 10
+    },
+    {
+      "id": "feeding",
+      "items": [
+        "alexscaves:sweetish_fish_green"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 1
+        }
+      ],
+      "even_entity_count": true,
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 1160,
+        "delta": 20,
+        "limit": 6000
+      },
+      "run_functions": [
+        {
+          "id": "animal_pen:feeding"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.food_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_green"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.food_cooldown",
+          "result_item": [
+            "alexscaves:sweetish_fish_green"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 10
+    },
+    {
+      "id": "feeding",
+      "items": [
+        "alexscaves:sweetish_fish_yellow"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 2
+        }
+      ],
+      "even_entity_count": true,
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 1160,
+        "delta": 20,
+        "limit": 6000
+      },
+      "run_functions": [
+        {
+          "id": "animal_pen:feeding"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.food_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_yellow"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.food_cooldown",
+          "result_item": [
+            "alexscaves:sweetish_fish_yellow"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 10
+    },
+    {
+      "id": "feeding",
+      "items": [
+        "alexscaves:sweetish_fish_blue"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 3
+        }
+      ],
+      "even_entity_count": true,
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 1160,
+        "delta": 20,
+        "limit": 6000
+      },
+      "run_functions": [
+        {
+          "id": "animal_pen:feeding"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.food_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_blue"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.food_cooldown",
+          "result_item": [
+            "alexscaves:sweetish_fish_blue"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 10
+    },
+    {
+      "id": "feeding",
+      "items": [
+        "alexscaves:sweetish_fish_pink"
+      ],
+      "conditions": [
+        {
+          "type": "amount",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "GummyColor",
+          "operator": "=",
+          "value": 4
+        }
+      ],
+      "even_entity_count": true,
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 1160,
+        "delta": 20,
+        "limit": 6000
+      },
+      "run_functions": [
+        {
+          "id": "animal_pen:feeding"
+        }
+      ],
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.food_ready",
+          "result_item": [
+            "alexscaves:sweetish_fish_pink"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.food_cooldown",
+          "result_item": [
+            "alexscaves:sweetish_fish_pink"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "redstone_signal": 1,
+      "ordering": 10
+    }
+  ]
+}

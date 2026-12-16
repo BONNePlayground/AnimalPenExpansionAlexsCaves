@@ -100,6 +100,11 @@ mixin {
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
+    // Local mod jars, e.g. unpublished Animal Pen builds (see animal_pens_local).
+    flatDir {
+        dir 'libs'
+    }
+
     maven {
         url "https://cursemaven.com"
         content {
@@ -129,7 +134,12 @@ dependencies {
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 
     implementation fg.deobf("curse.maven:architectury-api-419699:${architectury_api}")
-    implementation fg.deobf("curse.maven:animal-pens-1206722:${animal_pens_version}")
+    if (project.findProperty('animal_pens_local')) {
+        // Unpublished Animal Pen build from ./libs (flatDir resolves <name>-<version>.jar).
+        implementation fg.deobf(project.property('animal_pens_local'))
+    } else {
+        implementation fg.deobf("curse.maven:animal-pens-1206722:${animal_pens_version}")
+    }
 
     implementation fg.deobf("curse.maven:alexs-caves-924854:${alexs_caves_version}")
     implementation fg.deobf("curse.maven:citadel-331936:${citadel_version}")

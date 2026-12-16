@@ -1,0 +1,61 @@
+{
+  "entity": "minecraft:frog",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "froglight",
+      "items": [
+        "minecraft:magma_block"
+      ],
+      "requirements": [
+        {
+          "type": "mob",
+          "key": "variant",
+          "operator": "match",
+          "value": "alexscaves:primordial"
+        }
+      ],
+      "consumer": {
+        "type": "consume",
+        "limit_to_stack": true
+      },
+      "loot": {
+        "id": "alexscaves:animal_interactions/magma_cube/froglight",
+        "drop_limit": 2147483647,
+        "per_entity": false
+      },
+      "cooldown": {
+        "type": "linear",
+        "base": 6000,
+        "delta": -20,
+        "limit": 200
+      },
+      "text_lines": [
+        {
+          "short_text": "display.animal_pen.ready",
+          "long_text": "display.animal_pen.full_ready",
+          "result_item": [
+            "alexscaves:carmine_froglight"
+          ],
+          "visibility": "ready"
+        },
+        {
+          "short_text": "display.animal_pen.cooldown",
+          "long_text": "display.animal_pen.frog_light_cooldown",
+          "result_item": [
+            "alexscaves:carmine_froglight"
+          ],
+          "visibility": "cooldown",
+          "parameters": [
+            "[cooldown]"
+          ]
+        }
+      ],
+      "sound": "minecraft:entity.frog.eat",
+      "redstone_signal": 2,
+      "ordering": 20
+    }
+  ]
+}

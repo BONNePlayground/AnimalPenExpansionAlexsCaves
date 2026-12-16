@@ -1,0 +1,18 @@
+{
+  "entity": "alexscaves:sweetish_fish",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "ambient",
+      "cooldown": {
+        "type": "random",
+        "min": 1200,
+        "max": 6000
+      },
+      "sound": "alexscaves:sweetish_fish_flop",
+      "ordering": 90
+    }
+  ]
+}

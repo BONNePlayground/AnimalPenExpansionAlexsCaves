@@ -1,0 +1,18 @@
+{
+  "entity": "alexscaves:radgill",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "ambient",
+      "cooldown": {
+        "type": "random",
+        "min": 1200,
+        "max": 6000
+      },
+      "sound": "alexscaves:radgill_flop",
+      "ordering": 90
+    }
+  ]
+}

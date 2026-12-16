@@ -1,0 +1,18 @@
+{
+  "entity": "alexscaves:gloomoth",
+  "required_mods": [
+    "alexscaves"
+  ],
+  "interactions": [
+    {
+      "id": "ambient",
+      "cooldown": {
+        "type": "random",
+        "min": 1200,
+        "max": 6000
+      },
+      "sound": "alexscaves:gloomoth_flap",
+      "ordering": 90
+    }
+  ]
+}
