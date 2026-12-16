@@ -78,7 +78,7 @@ public class GummyBearPotionDigesting implements EntityFunction
 
         for (int i = 0; i < dropAmount; i++)
         {
-            scuteList.add(itemStack);
+            scuteList.add(itemStack.copy());
         }
 
         BlockEntity blockEntity = serverLevel.getBlockEntity(blockPos);

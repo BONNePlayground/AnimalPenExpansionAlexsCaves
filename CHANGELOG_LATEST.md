@@ -8,3 +8,4 @@ Update to Animal Pens 2.6.0.
 - Gummy Bear feeding, Sweetish Fish bucketing and the Primordial Frog froglight are only listed for the matching mob variant.
 - Mob animations are registered through the Animal Pen addon API.
 - Works with Alex's Caves Continued as well as the original Alex's Caves.
+- Fixed Gummy Bear potion digesting giving only one jelly bean when it is dropped on the ground.
