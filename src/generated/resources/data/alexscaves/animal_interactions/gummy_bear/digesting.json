@@ -8,326 +8,454 @@
       "id": "digesting",
       "items": [
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:night_vision"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:night_vision"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_night_vision"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_night_vision"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:invisibility"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:invisibility"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_invisibility"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_invisibility"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:leaping"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:leaping"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_leaping"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_leaping"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_leaping"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_leaping"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:fire_resistance"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:fire_resistance"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_fire_resistance"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_fire_resistance"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:swiftness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:swiftness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_swiftness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_swiftness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_swiftness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_swiftness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:slowness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:slowness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_slowness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_slowness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_slowness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_slowness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:turtle_master"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:turtle_master"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_turtle_master"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_turtle_master"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_turtle_master"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_turtle_master"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:water_breathing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:water_breathing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_water_breathing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_water_breathing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:poison"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:poison"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_poison"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_poison"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_poison"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_poison"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:regeneration"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:regeneration"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_regeneration"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_regeneration"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_regeneration"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_regeneration"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strength"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strength"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_strength"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_strength"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:strong_strength"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strong_strength"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:weakness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:weakness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_weakness"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_weakness"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:luck"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:luck"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:slow_falling"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:slow_falling"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "minecraft:long_slow_falling"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:long_slow_falling"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:magnetizing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:wind_charged"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:long_magnetizing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:weaving"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:deepsight"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:oozing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:long_deepsight"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "minecraft:infested"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:glowing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:magnetizing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:long_glowing"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:long_magnetizing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:haste"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:deepsight"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:long_haste"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:long_deepsight"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:strong_haste"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:glowing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:strong_hunger"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:long_glowing"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:sugar_rush"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:haste"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         },
         {
-          "Count": 1,
-          "id": "minecraft:potion",
-          "tag": {
-            "Potion": "alexscaves:long_sugar_rush"
-          }
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:long_haste"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
+        },
+        {
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:strong_haste"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
+        },
+        {
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:strong_hunger"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
+        },
+        {
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:sugar_rush"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
+        },
+        {
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "alexscaves:long_sugar_rush"
+            }
+          },
+          "count": 1,
+          "id": "minecraft:potion"
         }
       ],
       "consumer": {
@@ -359,326 +487,454 @@
           "long_text": "display.animal_pen.cooldown",
           "result_item": [
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:night_vision"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:night_vision"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_night_vision"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_night_vision"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:invisibility"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:invisibility"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_invisibility"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_invisibility"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:leaping"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:leaping"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_leaping"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_leaping"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_leaping"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_leaping"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:fire_resistance"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:fire_resistance"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_fire_resistance"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_fire_resistance"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:swiftness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:swiftness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_swiftness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_swiftness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_swiftness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_swiftness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:slowness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:slowness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_slowness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_slowness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_slowness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:turtle_master"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:turtle_master"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_turtle_master"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_turtle_master"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_turtle_master"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_turtle_master"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:water_breathing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:water_breathing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_water_breathing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_water_breathing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:poison"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:poison"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_poison"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_poison"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_poison"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_poison"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:regeneration"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:regeneration"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_regeneration"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_regeneration"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_regeneration"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_regeneration"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strength"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strength"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_strength"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_strength"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:strong_strength"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_strength"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:weakness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:weakness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_weakness"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_weakness"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:luck"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:luck"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:slow_falling"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:slow_falling"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "minecraft:long_slow_falling"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_slow_falling"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:magnetizing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:wind_charged"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:long_magnetizing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:weaving"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:deepsight"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:oozing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:long_deepsight"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:infested"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:glowing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:magnetizing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:long_glowing"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:long_magnetizing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:haste"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:deepsight"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:long_haste"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:long_deepsight"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:strong_haste"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:glowing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:strong_hunger"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:long_glowing"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:sugar_rush"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:haste"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             },
             {
-              "Count": 1,
-              "id": "minecraft:potion",
-              "tag": {
-                "Potion": "alexscaves:long_sugar_rush"
-              }
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:long_haste"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
+            },
+            {
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:strong_haste"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
+            },
+            {
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:strong_hunger"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
+            },
+            {
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:sugar_rush"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
+            },
+            {
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "alexscaves:long_sugar_rush"
+                }
+              },
+              "count": 1,
+              "id": "minecraft:potion"
             }
           ],
           "visibility": "cooldown",
