@@ -1,6 +1,6 @@
-# Version 1.3
+# Version 3.0
 
-First Fabric release, for Alex's Caves Continued on Minecraft 1.20.1. Requires Animal Pens 2.6.0.
+Update to Minecraft 1.20.6 for Alex's Caves Continued. Requires Animal Pens 2.6.0.
 
 - Every animal shows what it drops when attacked, or that it is protected.
 - Interactions are ordered like vanilla animals: feeding, products, extras, attack, ambient sound.

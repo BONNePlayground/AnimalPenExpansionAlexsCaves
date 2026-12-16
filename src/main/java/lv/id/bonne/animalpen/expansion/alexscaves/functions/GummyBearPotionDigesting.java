@@ -19,14 +19,15 @@ import lv.id.bonne.animalpen.interaction.value.Value;
 import lv.id.bonne.animalpen.processing.function.api.EntityFunction;
 import lv.id.bonne.animalpen.util.ItemTransferUtil;
 import net.minecraft.core.BlockPos;
-import net.minecraft.nbt.CompoundTag;
+import net.minecraft.core.Holder;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.alchemy.PotionUtils;
+import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 
@@ -39,7 +40,7 @@ public class GummyBearPotionDigesting implements EntityFunction
         ItemStack itemConsumed,
         int amount,
         Mob mob,
-        CompoundTag mobNBT,
+        ItemStack componentHolder,
         BlockPos blockPos,
         @Nullable String dataKey,
         @Nullable Value dataValue)
@@ -55,7 +56,7 @@ public class GummyBearPotionDigesting implements EntityFunction
         ItemStack itemConsumed,
         int amount,
         Mob mob,
-        CompoundTag mobNBT,
+        ItemStack componentHolder,
         BlockPos blockPos,
         @Nullable String dataKey,
         @Nullable Value dataValue)
@@ -71,7 +72,11 @@ public class GummyBearPotionDigesting implements EntityFunction
     {
         if (!(mob instanceof GummyBearEntity)) return false;
 
-        ItemStack itemStack = ACEffectRegistry.createJellybean(PotionUtils.getPotion(itemConsumed));
+        PotionContents contents = itemConsumed.get(DataComponents.POTION_CONTENTS);
+
+        if (contents == null || contents.potion().isEmpty()) return false;
+
+        ItemStack itemStack = ACEffectRegistry.createJellybean(contents.potion().map(Holder::value).get());
 
         int dropAmount = mob.getRandom().nextInt(2) + 3;
         List<ItemStack> scuteList = new ArrayList<>(dropAmount);

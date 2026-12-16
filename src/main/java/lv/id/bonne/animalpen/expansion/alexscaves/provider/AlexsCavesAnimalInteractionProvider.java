@@ -53,7 +53,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.alchemy.PotionUtils;
+import net.minecraft.world.item.alchemy.PotionContents;
 
 
 public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvider
@@ -290,9 +290,9 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
     private AnimalInteraction generatePotionEffects()
     {
-        ItemStack[] potionList = BuiltInRegistries.POTION.stream().
-            filter(potion -> !potion.hasInstantEffects() && !potion.getEffects().isEmpty()).
-            map(potion -> PotionUtils.setPotion(Items.POTION.getDefaultInstance(), potion)).
+        ItemStack[] potionList = BuiltInRegistries.POTION.holders().
+            filter(potion -> !potion.value().hasInstantEffects() && !potion.value().getEffects().isEmpty()).
+            map(potion -> PotionContents.createItemStack(Items.POTION, potion)).
             toArray(ItemStack[]::new);
 
         return AnimalInteractionBuilder.create("digesting").
@@ -352,7 +352,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
                 new AnimalInteractionEntry(Optional.of(entityType.builtInRegistryHolder().key()),
                     List.of(namespace),
                     interactions)).
-            getOrThrow(false, IllegalStateException::new);
+            getOrThrow();
 
         Path file = this.pathProvider.json(new ResourceLocation(namespace,
             entityType.builtInRegistryHolder().key().location().getPath() + "/" + interactionName));

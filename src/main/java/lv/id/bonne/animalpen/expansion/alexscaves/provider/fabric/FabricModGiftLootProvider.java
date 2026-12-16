@@ -7,12 +7,14 @@
 package lv.id.bonne.animalpen.expansion.alexscaves.provider.fabric;
 
 
+import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 
 import lv.id.bonne.animalpen.expansion.alexscaves.provider.loottable.AlexsCavesGiftLootProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.SimpleFabricLootTableProvider;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 
@@ -22,15 +24,16 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
  */
 public class FabricModGiftLootProvider extends SimpleFabricLootTableProvider
 {
-    public FabricModGiftLootProvider(FabricDataOutput output)
+    public FabricModGiftLootProvider(FabricDataOutput output,
+        CompletableFuture<HolderLookup.Provider> registryLookup)
     {
-        super(output, LootContextParamSets.GIFT);
+        super(output, registryLookup, LootContextParamSets.GIFT);
     }
 
 
     @Override
-    public void generate(BiConsumer<ResourceLocation, LootTable.Builder> consumer)
+    public void generate(HolderLookup.Provider registries, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
     {
-        new AlexsCavesGiftLootProvider().generate(consumer);
+        new AlexsCavesGiftLootProvider().generate(registries, consumer);
     }
 }
