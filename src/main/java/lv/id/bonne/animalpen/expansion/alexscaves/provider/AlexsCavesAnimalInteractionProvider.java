@@ -52,6 +52,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
@@ -85,7 +86,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
             // Primordial frog froglight is added next to the vanilla frog interactions, so it is written into
             // the Alex's Caves namespace, to not replace Animal Pen's own `minecraft:frog/froglight` file.
             futureList.add(this.generateInModNamespace(cache,
-                EntityType.FROG,
+                EntityTypes.FROG,
                 "froglight",
                 List.of(this.generatePrimordialFroglight()),
                 AlexsCaves.MODID));
