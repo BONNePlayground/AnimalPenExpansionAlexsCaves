@@ -68,16 +68,37 @@ dependencies {
     modImplementation "maven.modrinth:codxlib:${codxlib_version}"
 }
 
+// Dev-only code (the `/alexscaves_debug` command) lives in its own source set. Only `main` is packed into the
+// published jar, so nothing from `src/debug` is ever released.
+sourceSets {
+    debug {
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+
 loom {
+    mods {
+        animal_pen_expansion_alexs_caves {
+            sourceSet sourceSets.main
+        }
+        animal_pen_expansion_alexs_caves_debug {
+            sourceSet sourceSets.debug
+        }
+    }
+
     runs {
         client {
             client()
             programArg('--username=Dev')
             runDir 'run/client'
+            // Adds the debug source set, so `/alexscaves_debug` is available in dev runs.
+            source sourceSets.debug
         }
         server {
             server()
             runDir 'run/server'
+            source sourceSets.debug
         }
     }
 }
