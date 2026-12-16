@@ -42,13 +42,13 @@ public class AlexsCavesAnimalPenAddon implements AnimalPenAddon
 
         registrar.registerAviaryAnimation(ACEntityRegistry.NOTOR.get(), Mob::tick);
 
-        registrar.registerAquariumAnimation(ACEntityRegistry.TRILOCARIS.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.RADGILL.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.LANTERNFISH.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.TRIPODFISH.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.SWEETISH_FISH.get(), AlexsCavesAnimalPenAddon::swim);
 
-        // Sea pigs and gossamer worms stay still on the aquarium floor.
+        // Trilocarises, sea pigs and gossamer worms stay still on the aquarium floor.
+        registrar.registerAquariumAnimation(ACEntityRegistry.TRILOCARIS.get(), null, FLOOR_OFFSET);
         registrar.registerAquariumAnimation(ACEntityRegistry.SEA_PIG.get(), null, FLOOR_OFFSET);
         registrar.registerAquariumAnimation(ACEntityRegistry.GOSSAMER_WORM.get(), null, FLOOR_OFFSET);
     }
