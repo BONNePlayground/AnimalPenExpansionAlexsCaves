@@ -5,7 +5,6 @@ import com.github.alexmodguy.alexscaves.AlexsCaves;
 import com.github.alexmodguy.alexscaves.server.block.ACBlockRegistry;
 import java.util.function.BiConsumer;
 
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableSubProvider;
 import net.minecraft.resources.ResourceKey;
@@ -19,7 +18,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 public class AlexsCavesGiftLootProvider implements LootTableSubProvider
 {
     @Override
-    public void generate(HolderLookup.Provider registries, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
+    public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
     {
         consumer.accept(
             key("animal_interactions/magma_cube/froglight"),
