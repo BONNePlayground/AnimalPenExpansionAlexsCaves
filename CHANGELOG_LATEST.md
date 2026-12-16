@@ -1,6 +1,6 @@
-# Version 6.0
+# Version 7.0
 
-Update to Minecraft 1.21.4 for Alex's Caves Continued. Requires Animal Pens 2.6.0.
+Update to Minecraft 1.21.5 for Alex's Caves Continued. Requires Animal Pens 2.6.0.
 
 - Every animal shows what it drops when attacked, or that it is protected.
 - Interactions are ordered like vanilla animals: feeding, products, extras, attack, ambient sound.
