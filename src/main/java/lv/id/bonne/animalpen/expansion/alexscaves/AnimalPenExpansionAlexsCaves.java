@@ -6,7 +6,7 @@ import lv.id.bonne.animalpen.expansion.alexscaves.functions.GummyBearPotionDiges
 import lv.id.bonne.animalpen.processing.function.wrapper.EntityFunctionEntry;
 import lv.id.bonne.animalpen.registries.AnimalPenFunctionRegistry;
 import net.fabricmc.api.ModInitializer;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 
 /**
@@ -20,7 +20,7 @@ public class AnimalPenExpansionAlexsCaves implements ModInitializer
     public void onInitialize()
     {
         GUMMY_BEAR_POTIONS = AnimalPenFunctionRegistry.ENTITY_FUNCTIONS.register(
-            ResourceLocation.fromNamespaceAndPath(MOD_ID, "gummy_bear_potion"),
+            Identifier.fromNamespaceAndPath(MOD_ID, "gummy_bear_potion"),
             () -> new EntityFunctionEntry(new GummyBearPotionDigesting()));
     }
 

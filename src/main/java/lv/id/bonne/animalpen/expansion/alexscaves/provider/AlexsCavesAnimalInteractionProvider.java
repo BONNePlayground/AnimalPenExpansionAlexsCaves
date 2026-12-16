@@ -46,7 +46,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EntityType;
@@ -223,7 +223,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
         return AnimalInteractionBuilder.create("froglight").
             ingredient(CustomIngredient.of(Items.MAGMA_BLOCK)).
-            lootEntry(LootEntry.of(ResourceLocation.fromNamespaceAndPath(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
+            lootEntry(LootEntry.of(Identifier.fromNamespaceAndPath(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
             consume(new ConsumerEntry.Consume(true)).
             requirements(new ConditionEntry.MobCondition("variant", Operator.MATCH, new StringValue("alexscaves:primordial"))).
             cooldown(new CooldownEntry.Linear(6000, -20, 200)).
@@ -354,8 +354,8 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
                     interactions)).
             getOrThrow();
 
-        Path file = this.pathProvider.json(ResourceLocation.fromNamespaceAndPath(namespace,
-            entityType.builtInRegistryHolder().key().location().getPath() + "/" + interactionName));
+        Path file = this.pathProvider.json(Identifier.fromNamespaceAndPath(namespace,
+            entityType.builtInRegistryHolder().key().identifier().getPath() + "/" + interactionName));
 
         return DataProvider.saveStable(cache, json, file);
     }
