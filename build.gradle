@@ -29,9 +29,9 @@ neoForge {
             programArgument '--nogui'
             gameDirectory = project.file('run/server')
         }
-        // Data generation: `gradlew runData`, writes into src/generated/resources.
-        data {
-            data()
+        // Data generation: `gradlew runServerData`, writes into src/generated/resources.
+        serverData {
+            serverData()
             gameDirectory = project.file('run/data')
             programArguments.addAll '--mod', mod_id, '--all',
                 '--output', file('src/generated/resources/').getAbsolutePath(),

@@ -19,16 +19,14 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.EntityTypeTagsProvider;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
-import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 
 public class NeoForgeModEntityTypeTagProvider extends EntityTypeTagsProvider
 {
     public NeoForgeModEntityTypeTagProvider(PackOutput output,
-        CompletableFuture<HolderLookup.Provider> registriesFuture,
-        ExistingFileHelper existingFileHelper)
+        CompletableFuture<HolderLookup.Provider> registriesFuture)
     {
-        super(output, registriesFuture, AnimalPenExpansionAlexsCaves.MOD_ID, existingFileHelper);
+        super(output, registriesFuture, AnimalPenExpansionAlexsCaves.MOD_ID);
     }
 
 
