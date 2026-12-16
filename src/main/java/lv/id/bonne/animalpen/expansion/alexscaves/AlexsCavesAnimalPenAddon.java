@@ -45,10 +45,12 @@ public class AlexsCavesAnimalPenAddon implements AnimalPenAddon
         registrar.registerAquariumAnimation(ACEntityRegistry.TRILOCARIS.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.RADGILL.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.LANTERNFISH.get(), AlexsCavesAnimalPenAddon::swim);
-        registrar.registerAquariumAnimation(ACEntityRegistry.SEA_PIG.get(), AlexsCavesAnimalPenAddon::swim);
-        registrar.registerAquariumAnimation(ACEntityRegistry.GOSSAMER_WORM.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.TRIPODFISH.get(), AlexsCavesAnimalPenAddon::swim);
         registrar.registerAquariumAnimation(ACEntityRegistry.SWEETISH_FISH.get(), AlexsCavesAnimalPenAddon::swim);
+
+        // Sea pigs and gossamer worms stay still on the aquarium floor.
+        registrar.registerAquariumAnimation(ACEntityRegistry.SEA_PIG.get(), null, FLOOR_OFFSET);
+        registrar.registerAquariumAnimation(ACEntityRegistry.GOSSAMER_WORM.get(), null, FLOOR_OFFSET);
     }
 
 
@@ -56,4 +58,10 @@ public class AlexsCavesAnimalPenAddon implements AnimalPenAddon
     {
         mob.walkAnimation.update(0.6F, 0.4F, 1.0F);
     }
+
+
+    /**
+     * Moves a mob from the aquarium centre down to its floor.
+     */
+    private static final float FLOOR_OFFSET = -8 / 16f;
 }
