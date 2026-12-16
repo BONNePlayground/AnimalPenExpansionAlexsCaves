@@ -45,7 +45,7 @@ public class GummyBearPotionDigesting implements EntityFunction
         @Nullable String dataKey,
         @Nullable Value dataValue)
     {
-        return this.generatePotion(player.serverLevel(), itemConsumed, mob, blockPos);
+        return this.generatePotion(player.level(), itemConsumed, mob, blockPos);
     }
 
 
