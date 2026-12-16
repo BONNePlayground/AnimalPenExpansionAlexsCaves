@@ -6,6 +6,6 @@ Update to Minecraft 1.21.1 for Alex's Caves Continued. Requires Animal Pens 2.6.
 - Interactions are ordered like vanilla animals: feeding, products, extras, attack, ambient sound.
 - Each interaction is in its own file (`animal_interactions/<entity>/<interaction>.json`), so datapacks can override a single interaction.
 - Gummy Bear feeding, Sweetish Fish bucketing and the Primordial Frog froglight are only listed for the matching mob variant.
-- Sea Pigs and Gossamer Worms rest still on the aquarium floor instead of swimming in the middle.
+- Trilocarises, Sea Pigs and Gossamer Worms rest still on the aquarium floor instead of swimming in the middle.
 - Mob animations are registered through the Animal Pen addon API.
 - Fixed Gummy Bear potion digesting giving only one jelly bean when it is dropped on the ground.
