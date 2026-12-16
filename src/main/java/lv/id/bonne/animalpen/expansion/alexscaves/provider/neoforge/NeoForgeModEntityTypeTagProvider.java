@@ -17,7 +17,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.EntityTypeTagsProvider;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntityType;
 
 
@@ -57,7 +57,7 @@ public class NeoForgeModEntityTypeTagProvider extends EntityTypeTagsProvider
     /**
      * Returns registry id of an Alex's Caves entity type.
      */
-    private static ResourceLocation id(Supplier<? extends EntityType<?>> entityType)
+    private static Identifier id(Supplier<? extends EntityType<?>> entityType)
     {
         return BuiltInRegistries.ENTITY_TYPE.getKey(entityType.get());
     }
