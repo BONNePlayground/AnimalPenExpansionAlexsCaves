@@ -17,7 +17,7 @@ import java.util.List;
 import lv.id.bonne.animalpen.blocks.entities.AbstractAnimalPenBlockEntity;
 import lv.id.bonne.animalpen.interaction.value.Value;
 import lv.id.bonne.animalpen.processing.function.api.EntityFunction;
-import lv.id.bonne.animalpen.util.ItemTransferUtil;
+import lv.id.bonne.animalpen.platform.Services;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
@@ -91,7 +91,7 @@ public class GummyBearPotionDigesting implements EntityFunction
         if (blockEntity instanceof AbstractAnimalPenBlockEntity animalPenBlockEntity)
         {
             scuteList.forEach(stack ->
-                ItemTransferUtil.insertBellowOrDrop(serverLevel,
+                Services.ITEM_TRANSFER.insertBellowOrDrop(serverLevel,
                     stack,
                     animalPenBlockEntity.getBlockPos(),
                     animalPenBlockEntity.dropPosition()));

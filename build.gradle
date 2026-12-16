@@ -76,16 +76,10 @@ repositories {
         }
     }
 
-    maven {
-        name = 'Architectury'
-        url = 'https://maven.architectury.dev/'
-    }
 }
 
 dependencies {
-    // Animal Pen and its dependencies.
-    implementation "dev.architectury:architectury-neoforge:${architectury_api_version}"
-
+    // Animal Pen.
     if (project.findProperty('animal_pens_local')) {
         // Unpublished Animal Pen build from ./libs (flatDir resolves <name>-<version>.jar).
         implementation project.property('animal_pens_local')

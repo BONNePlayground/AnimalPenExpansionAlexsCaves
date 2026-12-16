@@ -4,7 +4,7 @@ package lv.id.bonne.animalpen.expansion.alexscaves;
 import lv.id.bonne.animalpen.expansion.alexscaves.functions.GummyBearPotionDigesting;
 import lv.id.bonne.animalpen.expansion.alexscaves.provider.neoforge.AlexsCavesNeoForgeDataGen;
 import lv.id.bonne.animalpen.processing.function.wrapper.EntityFunctionEntry;
-import lv.id.bonne.animalpen.registries.AnimalPenFunctionRegistry;
+import lv.id.bonne.animalpen.registries.AnimalPenRegistry;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -26,7 +26,7 @@ public class AnimalPenExpansionAlexsCaves
 
 
     public static final DeferredRegister<EntityFunctionEntry> ENTITY_FUNCTIONS =
-        DeferredRegister.create(AnimalPenFunctionRegistry.ENTITY_FUNCTIONS_REGISTRY_KEY, MOD_ID);
+        DeferredRegister.create(AnimalPenRegistry.ENTITY_FUNCTIONS_REGISTRY_KEY, MOD_ID);
 
 
     public static final DeferredHolder<EntityFunctionEntry, EntityFunctionEntry> GUMMY_BEAR_POTIONS =
