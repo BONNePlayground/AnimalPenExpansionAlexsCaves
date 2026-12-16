@@ -33,24 +33,24 @@ public class NeoForgeModEntityTypeTagProvider extends EntityTypeTagsProvider
     @Override
     protected void addTags(HolderLookup.Provider provider)
     {
-        this.tag(AnimalPenTags.ANIMAL_CAGE_PICKABLE).
-            addOptional(id(ACEntityRegistry.GAMMAROACH)).
-            addOptional(id(ACEntityRegistry.RAYCAT)).
-            addOptional(id(ACEntityRegistry.CANDICORN)).
-            addOptional(id(ACEntityRegistry.GUMMY_BEAR));
+        this.getOrCreateRawBuilder(AnimalPenTags.ANIMAL_CAGE_PICKABLE).
+            addOptionalElement(id(ACEntityRegistry.GAMMAROACH)).
+            addOptionalElement(id(ACEntityRegistry.RAYCAT)).
+            addOptionalElement(id(ACEntityRegistry.CANDICORN)).
+            addOptionalElement(id(ACEntityRegistry.GUMMY_BEAR));
 
-        this.tag(AnimalPenTags.BIRD_CATCHER_PICKABLE).
-            addOptional(id(ACEntityRegistry.GLOOMOTH)).
-            addOptional(id(ACEntityRegistry.NOTOR));
+        this.getOrCreateRawBuilder(AnimalPenTags.BIRD_CATCHER_PICKABLE).
+            addOptionalElement(id(ACEntityRegistry.GLOOMOTH)).
+            addOptionalElement(id(ACEntityRegistry.NOTOR));
 
-        this.tag(AnimalPenTags.WATER_MOB_CONTAINER_PICKABLE).
-            addOptional(id(ACEntityRegistry.TRILOCARIS)).
-            addOptional(id(ACEntityRegistry.RADGILL)).
-            addOptional(id(ACEntityRegistry.LANTERNFISH)).
-            addOptional(id(ACEntityRegistry.SEA_PIG)).
-            addOptional(id(ACEntityRegistry.GOSSAMER_WORM)).
-            addOptional(id(ACEntityRegistry.TRIPODFISH)).
-            addOptional(id(ACEntityRegistry.SWEETISH_FISH));
+        this.getOrCreateRawBuilder(AnimalPenTags.WATER_MOB_CONTAINER_PICKABLE).
+            addOptionalElement(id(ACEntityRegistry.TRILOCARIS)).
+            addOptionalElement(id(ACEntityRegistry.RADGILL)).
+            addOptionalElement(id(ACEntityRegistry.LANTERNFISH)).
+            addOptionalElement(id(ACEntityRegistry.SEA_PIG)).
+            addOptionalElement(id(ACEntityRegistry.GOSSAMER_WORM)).
+            addOptionalElement(id(ACEntityRegistry.TRIPODFISH)).
+            addOptionalElement(id(ACEntityRegistry.SWEETISH_FISH));
     }
 
 
