@@ -1,44 +1,32 @@
 package lv.id.bonne.animalpen.expansion.alexscaves;
 
 
-import com.mojang.logging.LogUtils;
-import org.slf4j.Logger;
-
+import dev.architectury.registry.registries.RegistrySupplier;
 import lv.id.bonne.animalpen.expansion.alexscaves.functions.GummyBearPotionDigesting;
 import lv.id.bonne.animalpen.processing.function.wrapper.EntityFunctionEntry;
 import lv.id.bonne.animalpen.registries.AnimalPenFunctionRegistry;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.RegistryObject;
+import net.fabricmc.api.ModInitializer;
+import net.minecraft.resources.ResourceLocation;
 
 
-// The value here should match an entry in the META-INF/mods.toml file
-// Mob animations are registered in AlexsCavesAnimalPenAddon, which Animal Pen finds by its @AnimalPenPlugin annotation.
-@Mod(AnimalPenExpansionAlexsCaves.MOD_ID)
-public class AnimalPenExpansionAlexsCaves
+/**
+ * Fabric entry point. It registers the addon entity functions into the Animal Pen function registry.
+ * Mob animations are registered in AlexsCavesAnimalPenAddon, which Animal Pen loads through the `animal_pen`
+ * entry point in fabric.mod.json.
+ */
+public class AnimalPenExpansionAlexsCaves implements ModInitializer
 {
-    public AnimalPenExpansionAlexsCaves()
+    @Override
+    public void onInitialize()
     {
-        IEventBus modBusEvent = FMLJavaModLoadingContext.get().getModEventBus();
-        ENTITY_FUNCTIONS.register(modBusEvent);
+        GUMMY_BEAR_POTIONS = AnimalPenFunctionRegistry.ENTITY_FUNCTIONS.register(
+            new ResourceLocation(MOD_ID, "gummy_bear_potion"),
+            () -> new EntityFunctionEntry(new GummyBearPotionDigesting()));
     }
-
-
-    public static final DeferredRegister<EntityFunctionEntry> ENTITY_FUNCTIONS =
-        DeferredRegister.create(AnimalPenFunctionRegistry.ENTITY_FUNCTIONS_REGISTRY_KEY, AnimalPenExpansionAlexsCaves.MOD_ID);
-
-
-    public static final RegistryObject<EntityFunctionEntry> GUMMY_BEAR_POTIONS =
-        ENTITY_FUNCTIONS.register("gummy_bear_potion", () ->
-            new EntityFunctionEntry(new GummyBearPotionDigesting())
-        );
 
 
     public static final String MOD_ID = "animal_pen_expansion_alexs_caves";
 
 
-    // Directly reference a slf4j logger
-    private static final Logger LOGGER = LogUtils.getLogger();
+    public static RegistrySupplier<EntityFunctionEntry> GUMMY_BEAR_POTIONS;
 }

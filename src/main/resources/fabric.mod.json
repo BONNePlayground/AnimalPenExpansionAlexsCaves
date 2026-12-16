@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "contact": {
+    "sources": "https://github.com/BONNePlayground/AnimalPenExpansionAlexsCaves",
+    "issues": "https://github.com/BONNePlayground/AnimalPenExpansionAlexsCaves/issues"
+  },
+  "license": "GPL-3.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "lv.id.bonne.animalpen.expansion.alexscaves.AnimalPenExpansionAlexsCaves"
+    ],
+    "animal_pen": [
+      "lv.id.bonne.animalpen.expansion.alexscaves.AlexsCavesAnimalPenAddon"
+    ],
+    "fabric-datagen": [
+      "lv.id.bonne.animalpen.expansion.alexscaves.provider.fabric.AlexsCavesFabricDataGen"
+    ]
+  },
+  "mixins": [
+    "animal_pen_expansion_alexs_caves.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_min_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version_range}",
+    "java": ">=${java_version}",
+    "animal_pen": ">=${animal_pen_min_version}",
+    "alexscaves": "*"
+  }
+}

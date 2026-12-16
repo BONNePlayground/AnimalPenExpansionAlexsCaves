@@ -42,6 +42,7 @@ import lv.id.bonne.animalpen.interaction.value.IntValue;
 import lv.id.bonne.animalpen.interaction.value.StringValue;
 import lv.id.bonne.animalpen.registries.AnimalPenFunctionRegistry;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
@@ -53,7 +54,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionUtils;
-import net.minecraftforge.registries.ForgeRegistries;
 
 
 public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvider
@@ -208,7 +208,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
             lootEntry(LootEntry.of(SeaPigEntity.DIGESTION_LOOT_TABLE)).
             consume(new ConsumerEntry.Consume(true)).
             cooldown(new CooldownEntry.Static(2000)).
-            sound(ACSoundRegistry.SEA_PIG_EAT.getId()).
+            sound(ACSoundRegistry.SEA_PIG_EAT.get().getLocation()).
             redstoneBit(2).
             ordering(ORDER_PRODUCE).
             textLines(TextEntry.ready("display.animal_pen.full_ready", lootItems)).
@@ -223,7 +223,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
         return AnimalInteractionBuilder.create("froglight").
             ingredient(CustomIngredient.of(Items.MAGMA_BLOCK)).
-            lootEntry(LootEntry.of(ResourceLocation.fromNamespaceAndPath(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
+            lootEntry(LootEntry.of(new ResourceLocation(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
             consume(new ConsumerEntry.Consume(true)).
             requirements(new ConditionEntry.MobCondition("variant", Operator.MATCH, new StringValue("alexscaves:primordial"))).
             cooldown(new CooldownEntry.Linear(6000, -20, 200)).
@@ -290,7 +290,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
     private AnimalInteraction generatePotionEffects()
     {
-        ItemStack[] potionList = ForgeRegistries.POTIONS.getValues().stream().
+        ItemStack[] potionList = BuiltInRegistries.POTION.stream().
             filter(potion -> !potion.hasInstantEffects() && !potion.getEffects().isEmpty()).
             map(potion -> PotionUtils.setPotion(Items.POTION.getDefaultInstance(), potion)).
             toArray(ItemStack[]::new);
@@ -354,7 +354,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
                     interactions)).
             getOrThrow(false, IllegalStateException::new);
 
-        Path file = this.pathProvider.json(ResourceLocation.fromNamespaceAndPath(namespace,
+        Path file = this.pathProvider.json(new ResourceLocation(namespace,
             entityType.builtInRegistryHolder().key().location().getPath() + "/" + interactionName));
 
         return DataProvider.saveStable(cache, json, file);
