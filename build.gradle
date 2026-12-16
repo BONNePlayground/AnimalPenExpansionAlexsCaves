@@ -125,10 +125,12 @@ tasks.register("generateDatapack", Zip) {
     group       = "mod"
     description = "Assembles a standalone datapack from the mod's data-driven files."
 
+    // Since pack format 82 (1.21.9) a pack names the formats it supports with min_format and max_format.
     def mcmeta = """
 {
   "pack": {
-    "pack_format": ${pack_version},
+    "min_format": ${pack_version},
+    "max_format": ${pack_version},
     "description": "${mod_name} data pack v${mod_version}"
   }
 }
