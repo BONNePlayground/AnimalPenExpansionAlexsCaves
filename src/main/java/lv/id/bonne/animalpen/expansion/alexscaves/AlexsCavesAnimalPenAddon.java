@@ -54,6 +54,6 @@ public class AlexsCavesAnimalPenAddon implements AnimalPenAddon
 
     private static void swim(Mob mob)
     {
-        mob.walkAnimation.update(0.6F, 0.4F);
+        mob.walkAnimation.update(0.6F, 0.4F, 1.0F);
     }
 }

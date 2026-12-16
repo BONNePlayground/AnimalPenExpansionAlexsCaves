@@ -208,7 +208,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
             lootEntry(LootEntry.of(SeaPigEntity.DIGESTION_LOOT_TABLE)).
             consume(new ConsumerEntry.Consume(true)).
             cooldown(new CooldownEntry.Static(2000)).
-            sound(ACSoundRegistry.SEA_PIG_EAT.get().getLocation()).
+            sound(ACSoundRegistry.SEA_PIG_EAT.get().location()).
             redstoneBit(2).
             ordering(ORDER_PRODUCE).
             textLines(TextEntry.ready("display.animal_pen.full_ready", lootItems)).
@@ -227,7 +227,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
             consume(new ConsumerEntry.Consume(true)).
             requirements(new ConditionEntry.MobCondition("variant", Operator.MATCH, new StringValue("alexscaves:primordial"))).
             cooldown(new CooldownEntry.Linear(6000, -20, 200)).
-            sound(SoundEvents.FROG_EAT.getLocation()).
+            sound(SoundEvents.FROG_EAT.location()).
             redstoneBit(2).
             ordering(ORDER_PRODUCE).
             textLines(TextEntry.ready("display.animal_pen.full_ready", froglight)).
@@ -290,7 +290,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
     private AnimalInteraction generatePotionEffects()
     {
-        ItemStack[] potionList = BuiltInRegistries.POTION.holders().
+        ItemStack[] potionList = BuiltInRegistries.POTION.listElements().
             filter(potion -> !potion.value().hasInstantEffects() && !potion.value().getEffects().isEmpty()).
             map(potion -> PotionContents.createItemStack(Items.POTION, potion)).
             toArray(ItemStack[]::new);
