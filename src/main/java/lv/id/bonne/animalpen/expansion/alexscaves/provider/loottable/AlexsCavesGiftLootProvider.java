@@ -6,24 +6,22 @@ import com.github.alexmodguy.alexscaves.server.block.ACBlockRegistry;
 import java.util.function.BiConsumer;
 
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.loot.LootTableSubProvider;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 
-public class AlexsCavesGiftLootProvider implements LootTableSubProvider
+public class AlexsCavesGiftLootProvider
 {
-    @Override
     public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
     {
         consumer.accept(
             key("animal_interactions/magma_cube/froglight"),
             LootTable.lootTable().withPool(LootPool.lootPool().
-                setRolls(ConstantValue.exactly(1)).
+                setRolls(ContextIntProviders.exactly(1)).
                 add(LootItem.lootTableItem(ACBlockRegistry.CARMINE_FROGLIGHT.get())))
         );
     }
