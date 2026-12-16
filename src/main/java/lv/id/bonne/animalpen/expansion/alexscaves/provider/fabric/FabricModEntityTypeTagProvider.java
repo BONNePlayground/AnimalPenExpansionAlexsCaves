@@ -12,17 +12,17 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.Supplier;
 
 import lv.id.bonne.animalpen.registries.AnimalPenTags;
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
-import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.EntityType;
 
 
-public class FabricModEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProvider
+public class FabricModEntityTypeTagProvider extends FabricTagsProvider.EntityTypeTagsProvider
 {
-    public FabricModEntityTypeTagProvider(FabricDataOutput output,
+    public FabricModEntityTypeTagProvider(FabricPackOutput output,
         CompletableFuture<HolderLookup.Provider> registriesFuture)
     {
         super(output, registriesFuture);

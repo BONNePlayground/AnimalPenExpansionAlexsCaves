@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version '1.18.1'
+    id 'net.fabricmc.fabric-loom' version '1.18.1'
     id 'maven-publish'
 }
 
@@ -34,11 +34,6 @@ repositories {
     }
 
     maven {
-        name = 'Architectury'
-        url = 'https://maven.architectury.dev/'
-    }
-
-    maven {
         url = 'https://cursemaven.com'
         content {
             includeGroup 'curse.maven'
@@ -47,25 +42,22 @@ repositories {
 }
 
 dependencies {
+    // Minecraft 26.1 and later is not obfuscated: no mappings and no remapping.
     minecraft "com.mojang:minecraft:${minecraft_version}"
-    mappings loom.officialMojangMappings()
 
-    modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
-
-    // Animal Pen and its dependencies.
-    modImplementation "dev.architectury:architectury-fabric:${architectury_api_version}"
+    implementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
 
     if (project.findProperty('animal_pens_local')) {
         // Unpublished Animal Pen build from ./libs (flatDir resolves <name>-<version>.jar).
-        modImplementation project.property('animal_pens_local')
+        implementation project.property('animal_pens_local')
     } else {
-        modImplementation "curse.maven:animal-pens-1206722:${animal_pens_version}"
+        implementation "curse.maven:animal-pens-1206722:${animal_pens_version}"
     }
 
     // Alex's Caves Continued and its library.
-    modImplementation "maven.modrinth:alexs-caves-continued:${alexs_caves_continued_version}"
-    modImplementation "maven.modrinth:codxlib:${codxlib_version}"
+    implementation "maven.modrinth:alexs-caves-continued:${alexs_caves_continued_version}"
+    implementation "maven.modrinth:codxlib:${codxlib_version}"
 }
 
 loom {

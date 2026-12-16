@@ -42,6 +42,8 @@ import lv.id.bonne.animalpen.interaction.value.IntValue;
 import lv.id.bonne.animalpen.interaction.value.StringValue;
 import lv.id.bonne.animalpen.registries.AnimalPenFunctionRegistry;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.component.DataComponentPatch;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
@@ -51,7 +53,7 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
 
@@ -290,10 +292,12 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
     private AnimalInteraction generatePotionEffects()
     {
-        ItemStack[] potionList = BuiltInRegistries.POTION.listElements().
+        ItemStackTemplate[] potionList = BuiltInRegistries.POTION.listElements().
             filter(potion -> !potion.value().hasInstantEffects() && !potion.value().getEffects().isEmpty()).
-            map(potion -> PotionContents.createItemStack(Items.POTION, potion)).
-            toArray(ItemStack[]::new);
+            map(potion -> new ItemStackTemplate(Items.POTION, DataComponentPatch.builder().
+                set(DataComponents.POTION_CONTENTS, new PotionContents(potion)).
+                build())).
+            toArray(ItemStackTemplate[]::new);
 
         return AnimalInteractionBuilder.create("digesting").
             ingredient(CustomIngredient.of(potionList)).

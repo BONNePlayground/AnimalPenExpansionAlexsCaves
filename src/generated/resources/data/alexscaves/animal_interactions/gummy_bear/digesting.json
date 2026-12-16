@@ -13,7 +13,6 @@
               "potion": "minecraft:night_vision"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -22,7 +21,6 @@
               "potion": "minecraft:long_night_vision"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -31,7 +29,6 @@
               "potion": "minecraft:invisibility"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -40,7 +37,6 @@
               "potion": "minecraft:long_invisibility"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -49,7 +45,6 @@
               "potion": "minecraft:leaping"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -58,7 +53,6 @@
               "potion": "minecraft:long_leaping"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -67,7 +61,6 @@
               "potion": "minecraft:strong_leaping"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -76,7 +69,6 @@
               "potion": "minecraft:fire_resistance"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -85,7 +77,6 @@
               "potion": "minecraft:long_fire_resistance"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -94,7 +85,6 @@
               "potion": "minecraft:swiftness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -103,7 +93,6 @@
               "potion": "minecraft:long_swiftness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -112,7 +101,6 @@
               "potion": "minecraft:strong_swiftness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -121,7 +109,6 @@
               "potion": "minecraft:slowness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -130,7 +117,6 @@
               "potion": "minecraft:long_slowness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -139,7 +125,6 @@
               "potion": "minecraft:strong_slowness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -148,7 +133,6 @@
               "potion": "minecraft:turtle_master"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -157,7 +141,6 @@
               "potion": "minecraft:long_turtle_master"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -166,7 +149,6 @@
               "potion": "minecraft:strong_turtle_master"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -175,7 +157,6 @@
               "potion": "minecraft:water_breathing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -184,7 +165,6 @@
               "potion": "minecraft:long_water_breathing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -193,7 +173,6 @@
               "potion": "minecraft:poison"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -202,7 +181,6 @@
               "potion": "minecraft:long_poison"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -211,7 +189,6 @@
               "potion": "minecraft:strong_poison"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -220,7 +197,6 @@
               "potion": "minecraft:regeneration"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -229,7 +205,6 @@
               "potion": "minecraft:long_regeneration"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -238,7 +213,6 @@
               "potion": "minecraft:strong_regeneration"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -247,7 +221,6 @@
               "potion": "minecraft:strength"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -256,7 +229,6 @@
               "potion": "minecraft:long_strength"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -265,7 +237,6 @@
               "potion": "minecraft:strong_strength"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -274,7 +245,6 @@
               "potion": "minecraft:weakness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -283,7 +253,6 @@
               "potion": "minecraft:long_weakness"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -292,7 +261,6 @@
               "potion": "minecraft:luck"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -301,7 +269,6 @@
               "potion": "minecraft:slow_falling"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -310,7 +277,6 @@
               "potion": "minecraft:long_slow_falling"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -319,7 +285,6 @@
               "potion": "minecraft:wind_charged"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -328,7 +293,6 @@
               "potion": "minecraft:weaving"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -337,7 +301,6 @@
               "potion": "minecraft:oozing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -346,7 +309,6 @@
               "potion": "minecraft:infested"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -355,7 +317,6 @@
               "potion": "alexscaves:magnetizing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -364,7 +325,6 @@
               "potion": "alexscaves:long_magnetizing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -373,7 +333,6 @@
               "potion": "alexscaves:deepsight"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -382,7 +341,6 @@
               "potion": "alexscaves:long_deepsight"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -391,7 +349,6 @@
               "potion": "alexscaves:glowing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -400,7 +357,6 @@
               "potion": "alexscaves:long_glowing"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -409,7 +365,6 @@
               "potion": "alexscaves:haste"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -418,7 +373,6 @@
               "potion": "alexscaves:long_haste"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -427,7 +381,6 @@
               "potion": "alexscaves:strong_haste"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -436,7 +389,6 @@
               "potion": "alexscaves:strong_hunger"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -445,7 +397,6 @@
               "potion": "alexscaves:sugar_rush"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         },
         {
@@ -454,7 +405,6 @@
               "potion": "alexscaves:long_sugar_rush"
             }
           },
-          "count": 1,
           "id": "minecraft:potion"
         }
       ],
@@ -492,7 +442,6 @@
                   "potion": "minecraft:night_vision"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -501,7 +450,6 @@
                   "potion": "minecraft:long_night_vision"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -510,7 +458,6 @@
                   "potion": "minecraft:invisibility"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -519,7 +466,6 @@
                   "potion": "minecraft:long_invisibility"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -528,7 +474,6 @@
                   "potion": "minecraft:leaping"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -537,7 +482,6 @@
                   "potion": "minecraft:long_leaping"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -546,7 +490,6 @@
                   "potion": "minecraft:strong_leaping"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -555,7 +498,6 @@
                   "potion": "minecraft:fire_resistance"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -564,7 +506,6 @@
                   "potion": "minecraft:long_fire_resistance"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -573,7 +514,6 @@
                   "potion": "minecraft:swiftness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -582,7 +522,6 @@
                   "potion": "minecraft:long_swiftness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -591,7 +530,6 @@
                   "potion": "minecraft:strong_swiftness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -600,7 +538,6 @@
                   "potion": "minecraft:slowness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -609,7 +546,6 @@
                   "potion": "minecraft:long_slowness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -618,7 +554,6 @@
                   "potion": "minecraft:strong_slowness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -627,7 +562,6 @@
                   "potion": "minecraft:turtle_master"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -636,7 +570,6 @@
                   "potion": "minecraft:long_turtle_master"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -645,7 +578,6 @@
                   "potion": "minecraft:strong_turtle_master"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -654,7 +586,6 @@
                   "potion": "minecraft:water_breathing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -663,7 +594,6 @@
                   "potion": "minecraft:long_water_breathing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -672,7 +602,6 @@
                   "potion": "minecraft:poison"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -681,7 +610,6 @@
                   "potion": "minecraft:long_poison"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -690,7 +618,6 @@
                   "potion": "minecraft:strong_poison"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -699,7 +626,6 @@
                   "potion": "minecraft:regeneration"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -708,7 +634,6 @@
                   "potion": "minecraft:long_regeneration"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -717,7 +642,6 @@
                   "potion": "minecraft:strong_regeneration"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -726,7 +650,6 @@
                   "potion": "minecraft:strength"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -735,7 +658,6 @@
                   "potion": "minecraft:long_strength"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -744,7 +666,6 @@
                   "potion": "minecraft:strong_strength"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -753,7 +674,6 @@
                   "potion": "minecraft:weakness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -762,7 +682,6 @@
                   "potion": "minecraft:long_weakness"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -771,7 +690,6 @@
                   "potion": "minecraft:luck"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -780,7 +698,6 @@
                   "potion": "minecraft:slow_falling"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -789,7 +706,6 @@
                   "potion": "minecraft:long_slow_falling"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -798,7 +714,6 @@
                   "potion": "minecraft:wind_charged"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -807,7 +722,6 @@
                   "potion": "minecraft:weaving"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -816,7 +730,6 @@
                   "potion": "minecraft:oozing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -825,7 +738,6 @@
                   "potion": "minecraft:infested"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -834,7 +746,6 @@
                   "potion": "alexscaves:magnetizing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -843,7 +754,6 @@
                   "potion": "alexscaves:long_magnetizing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -852,7 +762,6 @@
                   "potion": "alexscaves:deepsight"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -861,7 +770,6 @@
                   "potion": "alexscaves:long_deepsight"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -870,7 +778,6 @@
                   "potion": "alexscaves:glowing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -879,7 +786,6 @@
                   "potion": "alexscaves:long_glowing"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -888,7 +794,6 @@
                   "potion": "alexscaves:haste"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -897,7 +802,6 @@
                   "potion": "alexscaves:long_haste"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -906,7 +810,6 @@
                   "potion": "alexscaves:strong_haste"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -915,7 +818,6 @@
                   "potion": "alexscaves:strong_hunger"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -924,7 +826,6 @@
                   "potion": "alexscaves:sugar_rush"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             },
             {
@@ -933,7 +834,6 @@
                   "potion": "alexscaves:long_sugar_rush"
                 }
               },
-              "count": 1,
               "id": "minecraft:potion"
             }
           ],

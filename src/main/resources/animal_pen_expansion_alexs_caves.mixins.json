@@ -2,7 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "lv.id.bonne.animalpen.expansion.alexscaves.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "mixins": [
     "GloomothEntityAccessor"
   ],
