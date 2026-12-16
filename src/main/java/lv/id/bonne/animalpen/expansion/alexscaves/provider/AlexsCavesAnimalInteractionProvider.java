@@ -223,7 +223,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
 
         return AnimalInteractionBuilder.create("froglight").
             ingredient(CustomIngredient.of(Items.MAGMA_BLOCK)).
-            lootEntry(LootEntry.of(new ResourceLocation(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
+            lootEntry(LootEntry.of(ResourceLocation.fromNamespaceAndPath(AlexsCaves.MODID, "animal_interactions/magma_cube/froglight"))).
             consume(new ConsumerEntry.Consume(true)).
             requirements(new ConditionEntry.MobCondition("variant", Operator.MATCH, new StringValue("alexscaves:primordial"))).
             cooldown(new CooldownEntry.Linear(6000, -20, 200)).
@@ -354,7 +354,7 @@ public class AlexsCavesAnimalInteractionProvider extends AnimalInteractionProvid
                     interactions)).
             getOrThrow();
 
-        Path file = this.pathProvider.json(new ResourceLocation(namespace,
+        Path file = this.pathProvider.json(ResourceLocation.fromNamespaceAndPath(namespace,
             entityType.builtInRegistryHolder().key().location().getPath() + "/" + interactionName));
 
         return DataProvider.saveStable(cache, json, file);

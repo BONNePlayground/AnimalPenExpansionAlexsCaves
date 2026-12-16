@@ -20,7 +20,7 @@ public class AnimalPenExpansionAlexsCaves implements ModInitializer
     public void onInitialize()
     {
         GUMMY_BEAR_POTIONS = AnimalPenFunctionRegistry.ENTITY_FUNCTIONS.register(
-            new ResourceLocation(MOD_ID, "gummy_bear_potion"),
+            ResourceLocation.fromNamespaceAndPath(MOD_ID, "gummy_bear_potion"),
             () -> new EntityFunctionEntry(new GummyBearPotionDigesting()));
     }
 

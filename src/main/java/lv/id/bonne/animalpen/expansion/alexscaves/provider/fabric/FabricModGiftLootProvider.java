@@ -32,8 +32,8 @@ public class FabricModGiftLootProvider extends SimpleFabricLootTableProvider
 
 
     @Override
-    public void generate(HolderLookup.Provider registries, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
+    public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> consumer)
     {
-        new AlexsCavesGiftLootProvider().generate(registries, consumer);
+        new AlexsCavesGiftLootProvider().generate(consumer);
     }
 }
