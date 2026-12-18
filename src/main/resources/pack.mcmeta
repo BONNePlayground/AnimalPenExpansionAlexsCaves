@@ -1,6 +1,6 @@
 {
     "pack": {
         "description": "Animal Pen Alex's Caves Expansion resources",
-        "pack_format": ${pack_version}
+        "pack_format": 71
     }
 }
