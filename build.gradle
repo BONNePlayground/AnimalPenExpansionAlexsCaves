@@ -1,6 +1,9 @@
 plugins {
     id 'net.neoforged.moddev' version '2.0.150'
     id 'maven-publish'
+    id "com.modrinth.minotaur" version "2.+"
+    id 'net.darkhax.curseforgegradle' version '1.1.26'
+    id 'com.github.breadmoirai.github-release' version '2.5.2'
 }
 
 version = mod_version
@@ -162,3 +165,65 @@ tasks.register("generateDatapack", Zip) {
 }
 
 tasks.named("build") { dependsOn("generateDatapack") }
+
+modrinth {
+    token = System.getenv("MODRINTH_TOKEN")
+    projectId = "animal-pens-expansion-alexs-caves"
+    versionNumber = "${mod_version}-${minecraft_version}+NeoForge"
+    versionName = "${mod_version}-${minecraft_version}-NeoForge"
+    versionType = "release"
+    uploadFile = jar
+    gameVersions = ["26.2"]
+    loaders = ["neoforge"]
+    dependencies {
+        required.project "animalpens"
+        required.project "alexs-caves-continued"
+    }
+    changelog = file("CHANGELOG_LATEST.md").text
+
+    syncBodyFrom = file("README.md").text
+    tasks.modrinth.dependsOn(tasks.modrinthSyncBody)
+    tasks.modrinth.dependsOn(jar)
+}
+
+import net.darkhax.curseforgegradle.TaskPublishCurseForge
+
+tasks.register('curseforge', TaskPublishCurseForge) {
+    dependsOn(jar)
+    apiToken = System.getenv("CURSEFORGE_TOKEN")
+
+    def mainFile = upload(1496353, jar)
+
+    mainFile.displayName = "${mod_id}-neoforge-${minecraft_version}-${mod_version}"
+    mainFile.changelog = file("CHANGELOG_LATEST.md").text
+    mainFile.changelogType = 'markdown'
+    mainFile.releaseType = 'release'
+
+    mainFile.addGameVersion("26.2")
+    mainFile.addModLoader("NeoForge")
+    mainFile.addJavaVersion("Java 25")
+    mainFile.addEnvironment("Server", "Client")
+
+    // Required dependencies
+    mainFile.addRequirement("animal-pens")
+    mainFile.addRequirement("alexs-caves-continued")
+}
+
+githubRelease {
+    token = System.getenv("GITHUB_TOKEN") ?: ""
+    owner = "BONNePlayground"
+    repo = "AnimalPenExpansionAlexsCaves"
+    tagName = "${mod_version}-${minecraft_version}-neoforge"
+    targetCommitish = "26.2-neoforge"
+    releaseName = "${mod_version} (NeoForge ${minecraft_version})"
+    body = file("CHANGELOG_LATEST.md").text
+    draft = false
+    prerelease = false
+    allowUploadToExisting = false
+    overwrite = false
+    releaseAssets(tasks.named('generateDatapack').map { it.archiveFile })
+}
+
+tasks.named('githubRelease') {
+    dependsOn(tasks.named('generateDatapack'))
+}
