@@ -119,7 +119,7 @@ processResources {
 
     inputs.properties replaceProperties
 
-    filesMatching(['META-INF/neoforge.mods.toml', 'pack.mcmeta']) {
+    filesMatching('META-INF/neoforge.mods.toml') {
         expand replaceProperties
     }
 }
