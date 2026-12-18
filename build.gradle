@@ -14,7 +14,8 @@ plugins {
     id 'idea'
     id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
     id "com.modrinth.minotaur" version "2.+"
-    id 'com.matthewprenger.cursegradle' version '1.4.0'
+    id 'net.darkhax.curseforgegradle' version '1.1.26'
+    id 'com.github.breadmoirai.github-release' version '2.5.2'
 }
 
 apply plugin: 'org.spongepowered.mixin'
@@ -224,3 +225,65 @@ tasks.register("generateDatapack", Zip) {
 }
 
 tasks.named("build") { dependsOn("generateDatapack") }
+
+modrinth {
+    token = System.getenv("MODRINTH_TOKEN")
+    projectId = "animal-pens-expansion-alexs-caves"
+    versionNumber = "${mod_version}-${minecraft_version}+Forge"
+    versionName = "${mod_version}-${minecraft_version}-Forge"
+    versionType = "release"
+    uploadFile = jar
+    gameVersions = ["1.20.1"]
+    loaders = ["forge"]
+    dependencies {
+        required.project "animalpens"
+        required.project "alexs-caves"
+    }
+    changelog = file("CHANGELOG_LATEST.md").text
+
+    syncBodyFrom = file("README.md").text
+    tasks.modrinth.dependsOn(tasks.modrinthSyncBody)
+    tasks.modrinth.dependsOn(jar)
+}
+
+import net.darkhax.curseforgegradle.TaskPublishCurseForge
+
+tasks.register('curseforge', TaskPublishCurseForge) {
+    dependsOn(jar)
+    apiToken = System.getenv("CURSEFORGE_TOKEN")
+
+    def mainFile = upload(1496353, jar)
+
+    mainFile.displayName = "${mod_id}-forge-${minecraft_version}-${mod_version}"
+    mainFile.changelog = file("CHANGELOG_LATEST.md").text
+    mainFile.changelogType = 'markdown'
+    mainFile.releaseType = 'release'
+
+    mainFile.addGameVersion("1.20.1")
+    mainFile.addModLoader("Forge")
+    mainFile.addJavaVersion("Java 17")
+    mainFile.addEnvironment("Server", "Client")
+
+    // Required dependencies
+    mainFile.addRequirement("animal-pens")
+    mainFile.addRequirement("alexs-caves")
+}
+
+githubRelease {
+    token = System.getenv("GITHUB_TOKEN") ?: ""
+    owner = "BONNePlayground"
+    repo = "AnimalPenExpansionAlexsCaves"
+    tagName = "${mod_version}-${minecraft_version}-forge"
+    targetCommitish = "1.20.1"
+    releaseName = "${mod_version} (Forge ${minecraft_version})"
+    body = file("CHANGELOG_LATEST.md").text
+    draft = false
+    prerelease = false
+    allowUploadToExisting = false
+    overwrite = false
+    releaseAssets(tasks.named('generateDatapack').map { it.archiveFile })
+}
+
+tasks.named('githubRelease') {
+    dependsOn(tasks.named('generateDatapack'))
+}
